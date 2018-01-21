@@ -1,7 +1,7 @@
 # LANDSAT画像で遊ぶ。<br>
 ## 1. GDALとの戯れ<br>
 （参考）<br>
- GDAL C# [GDAL 参照](https://www.nuget.org/packages/GDAL/)<br>
+  利用なし　→ GDAL C# [GDAL 参照](https://www.nuget.org/packages/GDAL/)<br>
  GISInternals<br>
  http://download.gisinternals.com/<br><br>
 ① とりあえず、初期化API（Gdal.AllRegister();）<br>
@@ -62,6 +62,12 @@ LANDSAT8は複数の画像が存在する<br>
 ② BITMAP保存<br>
 　GeoTIFFのままで扱いにくいのでBITMAP出力を可能に<br>
 　→ https://trac.osgeo.org/gdal/browser/trunk/gdal/swig/csharp/apps/GDALRead.cs<br>
+( ﾟДﾟ)。。。<br>
+　Nugetで取得したGdalShapを利用すると「gdal_warp」の「CSharp_Band_ReadRaster」エントリーが見えない！？<br>
+　まぁ、不一致ってやつですな。。。ラッパー提供ってよくわからんなぁ。<br>
+　仕方ないので、一本化（↓）ですね。<br>
+  （http://download.gisinternals.com/）<br>
+
 ## 1. メタ情報の読み込み
 ## 1. んー。。。NDVI画像出力
 ## 1. シェープ範囲指定
