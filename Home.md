@@ -49,6 +49,19 @@
 
 
 ## 1. 画像の読み込み
+(参考)<br>
+https://trac.osgeo.org/gdal/browser/trunk/gdal/swig/csharp/apps/GDALInfo.cs<br>
+(確認)<br>
+画像の読み込み…よりも、GeoTIFFの中身を取得。<br>
+LANDSAT8は複数の画像が存在する<br>
+　→ https://www.restec.or.jp/satellite/landsat-8<br>
+データが大きいから…関東の一部を切り出して検証するか。。。<br>
+(検証内容)<br>
+① GDAL INFO<br>
+　GeoTIFFの中身を解析<br>
+② BITMAP保存<br>
+　GeoTIFFのままで扱いにくいのでBITMAP出力を可能に<br>
+　→ https://trac.osgeo.org/gdal/browser/trunk/gdal/swig/csharp/apps/GDALRead.cs<br>
 ## 1. メタ情報の読み込み
 ## 1. んー。。。NDVI画像出力
 ## 1. シェープ範囲指定
